@@ -18,6 +18,8 @@ applied consistently across all of them.
 - `infrastructure/` — infra repos
   - [homelab](https://github.com/bprieto12/homelab)
 - `qa-tools/` — QA tooling repos (none linked yet)
+- `uis/` — user interface app repos
+  - [papercast](https://github.com/bprieto12/papercast)
 
 Shared Claude skills will live alongside this structure and are not yet
 defined.
@@ -53,7 +55,7 @@ branch. Run `make init` first if a submodule hasn't been cloned yet.
 Add it as a submodule under the appropriate directory, using the SSH URL:
 
 ```sh
-git submodule add git@github.com:bprieto12/<repo>.git <apis|docs|infrastructure|qa-tools>/<repo>
+git submodule add git@github.com:bprieto12/<repo>.git <apis|docs|infrastructure|qa-tools|uis>/<repo>
 ```
 
 Then commit the change to `.gitmodules` and the new submodule reference.

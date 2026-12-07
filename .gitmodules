@@ -16,3 +16,6 @@
 [submodule "apis/go-rest-api-homelab"]
 	path = apis/go-rest-api-homelab
 	url = git@github.com:bprieto12/go-rest-api-homelab.git
+[submodule "uis/papercast"]
+	path = uis/papercast
+	url = git@github.com:bprieto12/papercast.git
