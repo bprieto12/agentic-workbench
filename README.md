@@ -13,6 +13,8 @@ applied consistently across all of them.
   - [go-rest-api-homelab](https://github.com/bprieto12/go-rest-api-homelab) (deploys to the homelab k3s cluster via Flux)
   - [python-rest-api-template](https://github.com/bprieto12/python-rest-api-template)
   - [apollo-federation-playground](https://github.com/bprieto12/apollo-federation-playground)
+- `apps/` — standalone apps and bots
+  - [day-trader](https://github.com/bprieto12/day-trader)
 - `docs/` — documentation repos
   - [software-engineering-blog](https://github.com/bprieto12/software-engineering-blog)
 - `infrastructure/` — infra repos

@@ -19,3 +19,6 @@
 [submodule "uis/papercast"]
 	path = uis/papercast
 	url = git@github.com:bprieto12/papercast.git
+[submodule "apps/day-trader"]
+	path = apps/day-trader
+	url = git@github.com:bprieto12/day-trader.git
